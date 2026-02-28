@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kavan, Be My Holi Partner ❤️</title>
+
+<style>
+body {
+  background: linear-gradient(#ffe6f0, #fff5cc);
+  font-family: 'Comic Sans MS', cursive;
+  text-align: center;
+  padding: 30px;
+  overflow: hidden;
+}
+
+h1 {
+  color: #ff4d6d;
+  font-size: 3em;
+}
+
+.card {
+  background: white;
+  border-radius: 25px;
+  padding: 25px;
+  max-width: 750px;
+  margin: auto;
+  box-shadow: 0px 0px 25px #ffb3c6;
+  position: relative;
+  z-index: 2;
+}
+
+img {
+  width: 250px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0px 0px 15px pink;
+}
+
+button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 20px;
+  font-size: 18px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+button:hover {
+  background: #ff1c4d;
+}
+
+#noBtn {
+  background: gray;
+}
+
+.color {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  animation: float 6s infinite;
+  opacity: 0.8;
+}
+
+@keyframes float {
+  from {transform: translateY(100vh);}
+  to {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio autoplay loop>
+  <source src="tumhotoh.mp3" type="audio/mpeg">
+</audio>
+
+<h1>Kavan 💖</h1>
+
+<div class="card">
+
+<!-- YOUR PHOTO -->
+<img src="us.jpg" alt="Us">
+
+<p>
+Hey my cutiee patotieee 🥺❤️<br><br>
+
+This Holi, I don’t just want colors on my face…  
+I want YOUR hands to put them there 🌸  
+I want us drenched in gulal, stealing hugs in between,  
+and clicking the most filmy messy selfies ever 📸  
+<br><br>
+Every festival feels incomplete without you…  
+and Holi without you? Impossible 🥹  
+So here I am asking in the most romantic way I know…  
+<br><br>
+Will you be my Holi partner and make this day  
+as colorful as my feelings for you? 🌈❤️
+</p>
+
+<br>
+
+<button onclick="yesClicked()">YES 💖</button>
+<button id="noBtn" onclick="noClicked()">NO 🙈</button>
+
+<p id="response"></p>
+</div>
+
+<script>
+function yesClicked() {
+  document.getElementById("response").innerHTML =
+  "YAYYYY 😭🌈❤️ My Holi is officially perfect now, Kavan 💖";
+  launchConfetti();
+}
+
+function noClicked() {
+  alert("Wrong button cutiee patotieee 😤 Try again 😘");
+}
+
+function createColors() {
+  for (let i = 0; i < 30; i++) {
+    let color = document.createElement("div");
+    color.className = "color";
+    color.style.left = Math.random() * 100 + "vw";
+    color.style.backgroundColor =
+      "hsl(" + Math.random() * 360 + ",100%,70%)";
+    color.style.animationDuration =
+      (Math.random() * 5 + 3) + "s";
+    document.body.appendChild(color);
+  }
+}
+
+function launchConfetti() {
+  for (let i = 0; i < 100; i++) {
+    let confetti = document.createElement("div");
+    confetti.className = "color";
+    confetti.style.left = Math.random() * 100 + "vw";
+    confetti.style.top = Math.random() * 100 + "vh";
+    confetti.style.backgroundColor =
+      "hsl(" + Math.random() * 360 + ",100%,70%)";
+    confetti.style.animationDuration = "2s";
+    document.body.appendChild(confetti);
+  }
+}
+
+createColors();
+</script>
+
+</body>
+</html>
